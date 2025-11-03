@@ -11,7 +11,7 @@ export default function Header() {
   <header className="relative bg-amber-800 rounded-2xl">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <Link href="/" className="font-bold text-lg md:text-xl text-white">
-          Vimos Mart cửa hàng tiện ích Dr Giang
+          Vimos Mart cửa hàng tiện ích Thao xinh đẹp
         </Link>
 
         <nav className="hidden md:flex items-center space-x-6">

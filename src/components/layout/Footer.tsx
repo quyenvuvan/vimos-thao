@@ -34,11 +34,11 @@ export default function Footer() {
             <ul className="space-y-3 md:space-y-4 text-sm md:text-base">
               <li className="text-gray-300 flex flex-col md:flex-row items-center justify-center space-y-1 md:space-y-0 md:space-x-2">
                 <span className="text-blue-400">📍</span>
-                <span className="text-center md:text-left">Số 1 ngõ 13 Hoàng Diệu - Thành Đông - Hải Phòng</span>
+                <span className="text-center md:text-left">Số 180, ngõ 541, Đường Bát Khối,Tổ 9,P Long Biên, Hà Nội</span>
               </li>
               <li className="text-gray-300 flex items-center justify-center space-x-2">
                 <span className="text-blue-400">📞</span>
-                <a href="tel:+84947858866" className="hover:text-blue-400 transition-colors">(+84) 0912. 180. 588</a>
+                <a href="tel:+84947858866" className="hover:text-blue-400 transition-colors">(+84) 0906. 522. 816</a>
               </li>
               <li className="text-gray-300 flex items-center justify-center space-x-2">
                 <span className="text-blue-400">🕒</span>
@@ -79,7 +79,7 @@ export default function Footer() {
                 <div>
                   <iframe
                    className='w-full'
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d261.829380854493!2d106.32202684368255!3d20.950440969650913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31359b67fd6aabfb%3A0x78ccd852e0eae529!2zMTMgSG_DoG5nIERp4buHdSwgUC4gQ-G6qW0gVGjGsOG7o25nLCBI4bqjaSBExrDGoW5nLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1761034067482!5m2!1svi!2s"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3724.380747276759!2d105.90634810980627!3d21.017446088088292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135a93b0e6bbdf1%3A0x4d8999f3f399c82!2zMTgwIE5nLiA1NDEgxJAuIELDoXQgS2jhu5FpLCBUaOG6oWNoIELDoG4sIExvbmcgQmnDqm4sIEjDoCBO4buZaSwgVmlldG5hbQ!5e0!3m2!1sen!2s!4v1762143398935!5m2!1sen!2s"
                     // width="300"
                     // height="200"
                     loading="lazy"
@@ -96,7 +96,7 @@ export default function Footer() {
         <div className="border-t border-gray-700 mt-6 pt-4">
           <div className="text-center">
             <div className="text-gray-400 text-base">
-              <p>&copy; {currentYear} Vimos Mart Dr Giang</p>
+              <p>&copy; {currentYear} Vimos Mart Thao xinh đẹp</p>
               <p className="mt-2 text-sm">Thiết kế bởi <span className="text-blue-400">@GiftyTech</span></p>
             </div>
           </div>
